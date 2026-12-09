@@ -1,0 +1,185 @@
+{
+  "_note": "example data: made-up bots, items and dates, not a real week",
+  "week": "example week 1, made up",
+  "on_request": [
+    "Research Bot",
+    "Draft Bot"
+  ],
+  "items": [
+    {
+      "bot": "Digest Bot",
+      "date": "2030-01-07",
+      "kind": "digest",
+      "title": "morning digest 1",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Digest Bot",
+      "date": "2030-01-08",
+      "kind": "digest",
+      "title": "morning digest 2",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Digest Bot",
+      "date": "2030-01-09",
+      "kind": "digest",
+      "title": "morning digest 3",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Digest Bot",
+      "date": "2030-01-10",
+      "kind": "digest",
+      "title": "morning digest 4",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Digest Bot",
+      "date": "2030-01-11",
+      "kind": "digest",
+      "title": "morning digest 5",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-07",
+      "kind": "digest",
+      "title": "daily digest 1",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-08",
+      "kind": "digest",
+      "title": "daily digest 2",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-09",
+      "kind": "digest",
+      "title": "daily digest 3",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-10",
+      "kind": "digest",
+      "title": "daily digest 4",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-11",
+      "kind": "digest",
+      "title": "daily digest 5",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-07",
+      "kind": "digest",
+      "title": "daily digest 6",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-08",
+      "kind": "digest",
+      "title": "daily digest 7",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-09",
+      "kind": "digest",
+      "title": "daily digest 8",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-10",
+      "kind": "digest",
+      "title": "daily digest 9",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-07",
+      "kind": "digest",
+      "title": "daily digest, flagged pick",
+      "outcome": "acted",
+      "note": "owner followed up on the flagged pick"
+    },
+    {
+      "bot": "Alert Bot",
+      "date": "2030-01-07",
+      "kind": "alert",
+      "title": "threshold alert",
+      "outcome": "acted",
+      "note": "owner asked for a deeper look"
+    },
+    {
+      "bot": "Research Bot",
+      "date": "2030-01-07",
+      "kind": "dig",
+      "title": "deep look at claim A",
+      "outcome": "acted",
+      "note": "discussed, saved as a note"
+    },
+    {
+      "bot": "Research Bot",
+      "date": "2030-01-07",
+      "kind": "dig",
+      "title": "deep look at claim B",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Draft Bot",
+      "date": "2030-01-07",
+      "kind": "draft",
+      "title": "post draft A",
+      "outcome": "shipped",
+      "note": "posted after edits"
+    },
+    {
+      "bot": "Draft Bot",
+      "date": "2030-01-07",
+      "kind": "draft",
+      "title": "thread draft B",
+      "outcome": "shipped",
+      "note": "posted"
+    },
+    {
+      "bot": "Draft Bot",
+      "date": "2030-01-07",
+      "kind": "draft",
+      "title": "post draft C",
+      "outcome": "skipped"
+    },
+    {
+      "bot": "Planner Bot",
+      "date": "2030-01-07",
+      "kind": "report",
+      "title": "daily to-do sweep 1",
+      "outcome": "acted",
+      "note": "owner checked items off"
+    },
+    {
+      "bot": "Planner Bot",
+      "date": "2030-01-08",
+      "kind": "report",
+      "title": "daily to-do sweep 2",
+      "outcome": "acted",
+      "note": "owner checked items off"
+    },
+    {
+      "bot": "Planner Bot",
+      "date": "2030-01-07",
+      "kind": "suggestion",
+      "title": "merge two lists",
+      "outcome": "skipped"
+    }
+  ]
+}

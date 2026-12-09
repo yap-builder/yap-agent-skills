@@ -1,0 +1,38 @@
+{
+  "kicker": "Example data / weekly report",
+  "theme": "light",
+  "accent": "#E0402B",
+  "kicker_color": "#E0402B",
+  "headline": [
+    "Shorter emails win.",
+    "4x more replies."
+  ],
+  "section": "Replies per 100 emails, last 4 weeks, example data",
+  "rows": [
+    {
+      "label": "Week 1",
+      "value": 3,
+      "display": "3",
+      "note": "long emails"
+    },
+    {
+      "label": "Week 2",
+      "value": 5,
+      "display": "5",
+      "note": "shorter subject lines"
+    },
+    {
+      "label": "Week 3",
+      "value": 9,
+      "display": "9",
+      "note": "one clear ask"
+    },
+    {
+      "label": "Week 4",
+      "value": 12,
+      "display": "12",
+      "note": "short body, one ask"
+    }
+  ],
+  "footer": "Example data. Swap in your own numbers and source line."
+}

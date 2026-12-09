@@ -12,7 +12,7 @@ The user wants a daily (or regular) roundup of a topic such as crypto, AI, gamin
 ## Setup (the agent builds it, the user approves it)
 The user names the topic. You propose defaults for scope, mode, and time window, and only ask the user to confirm them. Then do the rest yourself.
 
-1. **Confirm the topic and defaults.** The user names the topic. Propose defaults for scope (for example: "general crypto: majors, DeFi, regulation, hacks. No memecoins."), mode (`digest`, `alert`, or both), and the window (default: last 24 hours). Only ask the user to confirm them.
+1. **Confirm the topic and defaults.** The user names the topic. Propose defaults for scope (for example: "general crypto: majors, DeFi, regulation, hacks. No price chatter."), mode (`digest`, `alert`, or both), and the window (default: last 24 hours). Only ask the user to confirm them.
 2. **Build the source list, in this order:**
    1. **Official sources:** project and company blogs, docs, changelogs, GitHub releases, status pages, regulator and filing sites.
    2. **Data:** the main data sites for the field (for crypto: block explorers, DefiLlama, on-chain dashboards; for AI: benchmarks and leaderboards).

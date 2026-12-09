@@ -1,0 +1,41 @@
+{
+  "kicker": "Example data / max layout",
+  "theme": "light",
+  "accent": "#2F6FEB",
+  "kicker_color": "#2F6FEB",
+  "headline": [
+    "Five rows.",
+    "Three headline lines.",
+    "Still fits."
+  ],
+  "section": "Hours saved per week, example data",
+  "rows": [
+    {
+      "label": "Inbox triage",
+      "value": 6.5,
+      "display": "6.5h",
+      "note": "hidden at this density"
+    },
+    {
+      "label": "Daily digest",
+      "value": 4,
+      "display": "4h"
+    },
+    {
+      "label": "Draft replies",
+      "value": 3.5,
+      "display": "3.5h"
+    },
+    {
+      "label": "Research digs",
+      "value": 2,
+      "display": "2h"
+    },
+    {
+      "label": "Weekly review",
+      "value": 1,
+      "display": "1h"
+    }
+  ],
+  "footer": "Example data. 5 rows is the max; notes hide when rows get this tight."
+}

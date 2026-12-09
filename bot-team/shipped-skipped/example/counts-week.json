@@ -1,0 +1,44 @@
+{
+  "_note": "example data: made-up bots and counts, not a real week",
+  "week": "example week 2, made up (tallied per bot)",
+  "on_request": [
+    "Research Bot"
+  ],
+  "counts": [
+    {
+      "bot": "Alert Bot",
+      "sent": 18,
+      "acted": 30,
+      "shipped": 30,
+      "note": "30 follow-ups on items first surfaced in an alert; follow-ups can outnumber sends"
+    },
+    {
+      "bot": "Draft Bot",
+      "sent": 8,
+      "acted": 8,
+      "shipped": 8,
+      "note": "every draft went out after edits"
+    },
+    {
+      "bot": "Research Bot",
+      "sent": 6,
+      "acted": 2,
+      "shipped": 0,
+      "note": "6 deep looks on request; 2 were used"
+    },
+    {
+      "bot": "Planner Bot",
+      "sent": 12,
+      "acted": 5,
+      "shipped": 0,
+      "note": "daily sweeps; items checked off on 5 days"
+    },
+    {
+      "bot": "Digest Bot",
+      "sent": 14,
+      "acted": 0,
+      "shipped": 0,
+      "note": "morning digests, no follow-up"
+    }
+  ]
+}

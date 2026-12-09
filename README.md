@@ -1,98 +1,48 @@
 # yap-agent-skills
 
-Skills that make your AI agent check a claim before you believe it: primary sources, its own on-chain read for crypto claims, every fact labeled. Plus daily digests and ghostwriting.
+Skills for Grok Bot. Pick what you want to get done, open the folder, copy the skill into your bot.
 
-For anyone who gets a claim, a raise, a project or a link and wants to know what is real before acting on it.
+Each skill is a folder with a `SKILL.md` file. The folders below are named by what you want to get done.
 
-dig-contract is the skill behind the Proof Hunter bot on Grok: https://x.ai/bot/UTHmG8NtAQP5_6mAxdPeT
+## research
 
-Free and plain text. Works in Claude Code, Cursor, Codex, and Grok Bot. Each skill is a folder with a `SKILL.md` file (YAML frontmatter with `name` and `description`, then instructions). Your agent reads the description and loads the skill when it fits the task.
+Look into a claim, a project or a link and find out what is real.
 
-## Skills
+| Skill | What it does | Works in |
+| --- | --- | --- |
+| [dig-contract](research/dig-contract/) | The claim checker behind Proof Hunter. Checks a lead or claim with primary sources and its own on-chain read, and returns a short findings brief with labeled facts and no verdict. | Grok Bot, Claude Code, Cursor |
 
-| Skill | What it does |
-| --- | --- |
-| [dig-contract](skills/dig-contract/SKILL.md) | The claim checker behind Proof Hunter (not a smart-contract auditor). Research a lead or claim: quick check first, primary sources, own read-only on-chain read, and a findings brief of 500 words or less with labeled facts, a required self-challenge, Details in the same file, and no verdict. |
+## x-growth
 
-### Also in this pack
+Grow on X: write posts, keep up with your topics, and turn numbers into a card.
 
-| Skill | What it does |
-| --- | --- |
-| [scout-digest](skills/scout-digest/SKILL.md) | Turn a list of trusted sources into a short daily digest (what happened, why it matters, links), with a silent-unless-big alert mode. |
-| [ghostwriter](skills/ghostwriter/SKILL.md) | Draft social posts in your voice from a link, text, or voice note. Reads style notes first, offers 1 to 3 options, and learns from your edits and posts. Can export a draft vs posted history. Never publishes. |
+| Skill | What it does | Works in |
+| --- | --- | --- |
+| [ghostwriter](x-growth/ghostwriter/) | Drafts social posts in your voice from a link, text, or voice note, and learns from your edits. You post; it never publishes. | Grok Bot, Claude Code, Cursor |
+| [scout-digest](x-growth/scout-digest/) | Turns a list of trusted sources into a short daily digest, with a silent-unless-big alert mode. | Grok Bot, Claude Code, Cursor |
+| [statcard](x-growth/statcard/) | Turns a small JSON file into a clean 1600x900 stat card image, like a "this week in numbers" card. | Grok Bot, Claude Code, Cursor (needs the fonts off Grok Bot) |
 
-## Install
+## bot-team
 
-If your agent can install it for you, send it this prompt:
+Run several bots together and see which ones are worth keeping.
 
-```text
-Install the skills from https://github.com/yap-builder/yap-agent-skills: clone it, copy the folders under skills/ into my skills folder (Claude Code: ~/.claude/skills/, Cursor or Codex: ~/.agents/skills/), then tell me to restart.
-```
+| Skill | What it does | Works in |
+| --- | --- | --- |
+| [bot-night-shift](bot-team/bot-night-shift/) | A small team of bots works overnight through one shared log file, and you read one short wrap in the morning. | Grok Bot |
+| [shipped-skipped](bot-team/shipped-skipped/) | Once a week, counts what each bot sent and what you did with it, and suggests cuts for streams nobody uses. | Grok Bot |
 
-To do it by hand: for Claude Code, Cursor, and Codex, clone the repo, then copy (or symlink) the skill folders you want into your tool's skills folder.
+## How to install a skill
 
-```bash
-git clone https://github.com/yap-builder/yap-agent-skills.git
-cd yap-agent-skills
-```
+Send your Grok Bot the link to the skill folder you want and ask it to save the skill. For example, the dig-contract folder is at `research/dig-contract`.
 
-### Claude Code
-- Personal (all projects): `~/.claude/skills/`
-- One project: `.claude/skills/` in the project root
+Or do it by hand: clone the repo with `git clone https://github.com/yap-builder/yap-agent-skills.git`, then copy the skill folder (it holds `SKILL.md`) into your bot's skills.
 
-```bash
-mkdir -p ~/.claude/skills
-cp -r skills/* ~/.claude/skills/
-```
+## Tools
 
-### Cursor
-- Personal: `~/.cursor/skills/` (or `~/.agents/skills/`)
-- One project: `.cursor/skills/` (or `.agents/skills/`) in the project root
-- Cursor also reads `.claude/skills/`, `~/.claude/skills/`, `.codex/skills/`, and `~/.codex/skills/`, so a Claude Code or Codex install works in Cursor too.
-
-```bash
-mkdir -p ~/.cursor/skills
-cp -r skills/* ~/.cursor/skills/
-```
-
-### Codex
-- Personal: `~/.agents/skills/`
-- One project: `.agents/skills/` in the repo (Codex scans from where you launch it up to the repo root)
-
-```bash
-mkdir -p ~/.agents/skills
-cp -r skills/* ~/.agents/skills/
-```
-
-**One folder for Cursor and Codex:** both read `~/.agents/skills/`, so installing there covers both.
-
-Restart your tool after installing so it picks up new skills. Folder names must match the `name` in each `SKILL.md`.
-
-### Grok Bot
-Send a bot the repo link and ask it to save the skills.
-
-## Tested
-- Claude Code with Claude Opus 5.5 (November 2026): all three skills were picked up from their descriptions alone and followed their steps.
-- Grok Bot (November 2026): all three skills ran end to end.
-- Cursor (model: Auto, November 2026): the skills loaded on their own. Agents sometimes said they had opened pages they only saw in search results, so check the sources they cite.
-- Codex: install path follows its docs, not tested live yet.
-
-Results depend on the model. The skills are plain instructions: a stronger model follows them closely, while a weaker one may skip a step or claim a check it didn't do, even when the skill itself is working.
-
-Tried a skill on another model or tool? Open an issue and say what worked and what didn't: https://github.com/yap-builder/yap-agent-skills/issues
-
-## Tools the skills expect
-The skills are tool-agnostic. They work best when your agent has:
-- Web search and page fetch
-- A block explorer or public RPC for on-chain reads in dig-contract
-- A drafting tool (for example Typefully or Buffer) if you want ghostwriter to save unscheduled drafts
-
-None of these skills post, trade, or move funds. Each one writes only its own local files: dig-contract its brief, scout-digest its config and log, ghostwriter its style notes, drafts log, and an export file when you ask for one. Ghostwriter can also save an unscheduled draft in a drafting tool if you have one; you still publish it yourself.
-
-## Contributing
-Issues and pull requests welcome. Keep skills short, practical, and tool-agnostic.
+- [rawfetch](https://github.com/yap-builder/rawfetch): Paste a link, get the verbatim text for you or your AI agent: YouTube captions, Reddit threads with comments, articles.
 
 ## License
+
 [MIT](LICENSE)
 
 Built by [@Yap452](https://x.com/Yap452).

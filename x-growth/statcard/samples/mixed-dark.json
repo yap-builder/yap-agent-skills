@@ -1,0 +1,30 @@
+{
+  "kicker": "Example data / price moves",
+  "theme": "dark",
+  "accent": "#3DDC97",
+  "headline": [
+    "Green week, one red."
+  ],
+  "section": "7 day change, example data",
+  "rows": [
+    {
+      "label": "Token X",
+      "value": 42,
+      "display": "+42%",
+      "color": "#3DDC97"
+    },
+    {
+      "label": "Token Y",
+      "value": 18,
+      "display": "+18%",
+      "color": "#3DDC97"
+    },
+    {
+      "label": "Token Z",
+      "value": -27,
+      "display": "-27%",
+      "color": "#FF5A4E"
+    }
+  ],
+  "footer": "Example data. Bars scale to the largest absolute value."
+}

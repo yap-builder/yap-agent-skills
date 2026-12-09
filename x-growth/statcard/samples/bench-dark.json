@@ -1,0 +1,30 @@
+{
+  "kicker": "Example data / agent benchmark",
+  "theme": "dark",
+  "headline": [
+    "Three agents ran a shop.",
+    "None made a profit."
+  ],
+  "section": "Avg loss per shop, 72 hours, example data",
+  "rows": [
+    {
+      "label": "Agent A",
+      "value": 89,
+      "display": "-$89",
+      "note": "0 sales. lost least by doing least"
+    },
+    {
+      "label": "Agent B",
+      "value": 203,
+      "display": "-$203",
+      "note": "11 sales, $698 revenue. iterated fastest"
+    },
+    {
+      "label": "Agent C",
+      "value": 256,
+      "display": "-$256",
+      "note": "1 sale. promised features it had not built"
+    }
+  ],
+  "footer": "Example data for the statcard sample. Not a real benchmark."
+}
