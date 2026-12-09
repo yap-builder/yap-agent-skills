@@ -10,7 +10,7 @@ Look into a claim, a project or a link and find out what is real.
 
 | Skill | What it does | Works in |
 | --- | --- | --- |
-| [dig-contract](research/dig-contract/) | Checks a claim with primary sources and its own read-only look at the blockchain, and returns a short findings brief with labeled facts and no verdict. It is the checker behind Proof Hunter, a public Grok Bot that runs this skill. | Grok Bot, Claude Code, Cursor |
+| [dig-contract](research/dig-contract/) | Checks a claim with primary sources and its own read-only look at the blockchain, and returns a short findings brief with labeled facts and no verdict. | Grok Bot, Claude Code, Cursor |
 
 ## x-growth
 
