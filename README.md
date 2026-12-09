@@ -37,6 +37,8 @@ Send your Grok Bot the link to the skill folder you want and ask it to save the 
 
 Or do it by hand: clone the repo with `git clone https://github.com/yap-builder/yap-agent-skills.git`, then copy the skill folder (it holds `SKILL.md`) into your bot's skills.
 
+If you already have a skill with the same name, save this one under a new name so it doesn't replace yours.
+
 ## Tools
 
 - [rawfetch](https://github.com/yap-builder/rawfetch): Paste a link, get the verbatim text for you or your AI agent: YouTube captions, Reddit threads with comments, articles.
