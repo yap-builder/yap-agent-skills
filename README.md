@@ -1,8 +1,8 @@
 # yap-agent-skills
 
-Skills for Grok Bot. Pick what you want to get done, open the folder, copy the skill into your bot.
+Skills for AI agents, built for [Grok Bot](https://docs.grok.com/grok-bot/overview). Most also work in Claude Code and Cursor: see the "Works in" column. Pick what you want to get done, open the folder, copy the skill into your agent.
 
-Each skill is a folder with a `SKILL.md` file. The folders below are named by what you want to get done.
+Each skill is a folder with a `SKILL.md` file: plain instructions your agent reads. The folders below are named by what you want to get done.
 
 ## research
 
@@ -10,7 +10,7 @@ Look into a claim, a project or a link and find out what is real.
 
 | Skill | What it does | Works in |
 | --- | --- | --- |
-| [dig-contract](research/dig-contract/) | The claim checker behind Proof Hunter. Checks a lead or claim with primary sources and its own on-chain read, and returns a short findings brief with labeled facts and no verdict. | Grok Bot, Claude Code, Cursor |
+| [dig-contract](research/dig-contract/) | Checks a claim with primary sources and its own read-only look at the blockchain, and returns a short findings brief with labeled facts and no verdict. It is the checker behind Proof Hunter, a public Grok Bot that runs this skill. | Grok Bot, Claude Code, Cursor |
 
 ## x-growth
 
@@ -20,7 +20,7 @@ Grow on X: write posts, keep up with your topics, and turn numbers into a card.
 | --- | --- | --- |
 | [ghostwriter](x-growth/ghostwriter/) | Drafts social posts in your voice from a link, text, or voice note, and learns from your edits. You post; it never publishes. | Grok Bot, Claude Code, Cursor |
 | [scout-digest](x-growth/scout-digest/) | Turns a list of trusted sources into a short daily digest, with a silent-unless-big alert mode. | Grok Bot, Claude Code, Cursor |
-| [statcard](x-growth/statcard/) | Turns a small JSON file into a clean 1600x900 stat card image, like a "this week in numbers" card. | Grok Bot, Claude Code, Cursor (needs the fonts off Grok Bot) |
+| [statcard](x-growth/statcard/) | Turns a small JSON file into a clean 1600x900 stat card image, like a "this week in numbers" card. [Sample cards](x-growth/statcard/samples/). | Grok Bot, Claude Code, Cursor. Off Grok Bot it needs three free fonts: [how to get them](x-growth/statcard/README.md#fonts) |
 
 ## bot-team
 
@@ -28,20 +28,42 @@ Run several bots together and see which ones are worth keeping.
 
 | Skill | What it does | Works in |
 | --- | --- | --- |
-| [bot-night-shift](bot-team/bot-night-shift/) | A small team of bots works overnight through one shared log file, and you read one short wrap in the morning. | Grok Bot |
-| [shipped-skipped](bot-team/shipped-skipped/) | Once a week, counts what each bot sent and what you did with it, and suggests cuts for streams nobody uses. | Grok Bot |
+| [bot-night-shift](bot-team/bot-night-shift/) | A small team of bots works overnight through one shared log file, and you read one short wrap in the morning. [Example night](bot-team/bot-night-shift/example/). | Grok Bot |
+| [shipped-skipped](bot-team/shipped-skipped/) | Once a week, counts what each bot sent and what you did with it, and suggests cuts for streams nobody uses. [Example report](bot-team/shipped-skipped/example/report.md). | Grok Bot |
+
+statcard, bot-night-shift and shipped-skipped come with small Python tools. They only read and write local files and make no network calls. statcard needs Pillow; the other two need only Python.
 
 ## How to install a skill
 
-Send your Grok Bot the link to the skill folder you want and ask it to save the skill. For example, the dig-contract folder is at `research/dig-contract`.
+**Grok Bot:** send your bot the link to the skill folder you want and ask it to save the skill. For example, the dig-contract folder is at `research/dig-contract`.
 
-Or do it by hand: clone the repo with `git clone https://github.com/yap-builder/yap-agent-skills.git`, then copy the skill folder (it holds `SKILL.md`) into your bot's skills.
+**Claude Code and Cursor:** clone the repo, then copy the skill folder (the one that holds `SKILL.md`) into your skills folder.
 
-If you already have a skill with the same name, save this one under a new name so it doesn't replace yours.
+```bash
+git clone https://github.com/yap-builder/yap-agent-skills.git
+cd yap-agent-skills
+mkdir -p ~/.claude/skills && cp -r research/dig-contract ~/.claude/skills/   # Claude Code
+mkdir -p ~/.cursor/skills && cp -r research/dig-contract ~/.cursor/skills/   # Cursor
+```
+
+- Claude Code: `~/.claude/skills/` for all projects, or `.claude/skills/` inside one project.
+- Cursor: `~/.cursor/skills/` (or `~/.agents/skills/`), or `.cursor/skills/` inside one project. Cursor also reads `~/.claude/skills/`, so a Claude Code install works in Cursor too.
+- Restart the app after adding a skill.
+
+**Name clash:** if you already have a skill with the same name, save this one under a new name so it doesn't replace yours. In Grok Bot, ask it to use a new name. By hand, rename the folder and the `name:` line at the top of its `SKILL.md`: the two must match.
+
+## Tested
+
+- Grok Bot (November and December 2026): every skill ran end to end, and installing from a folder link worked.
+- Claude Code with Claude Opus 5.5 (November and December 2026): dig-contract, ghostwriter, scout-digest and statcard were picked up from their descriptions alone and followed their steps.
+- Cursor (November and December 2026): the skills loaded on their own. With the model on Auto, agents sometimes said they had opened pages they only saw in search results, so check the sources they cite.
+
+Results depend on the model. The skills are plain instructions: a stronger model follows them closely, while a weaker one may skip a step or claim a check it didn't do.
 
 ## Tools
 
 - [rawfetch](https://github.com/yap-builder/rawfetch): Paste a link, get the verbatim text for you or your AI agent: YouTube captions, Reddit threads with comments, articles.
+- [x-fetch](https://github.com/yap-builder/x-fetch): Paste an X link, get the exact text of the post or the whole thread, for you or your AI agent. Official X API, no AI, one file.
 
 ## License
 
