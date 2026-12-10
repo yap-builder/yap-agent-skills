@@ -1,5 +1,7 @@
 # Shipped / skipped: example week 1, made up
 
+> example data: made-up bots and counts, not a real week.
+
 ## Shipped this week
 - Draft Bot: post draft A (posted after edits)
 - Draft Bot: thread draft B (posted)

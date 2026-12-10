@@ -1,5 +1,7 @@
 # Shipped / skipped: example week 2, made up (tallied per bot)
 
+> example data: made-up bots and counts, not a real week.
+
 ## Shipped this week
 - Alert Bot: 30 shipped (30 follow-ups on items first surfaced in an alert; follow-ups can outnumber sends)
 - Draft Bot: 8 shipped (every draft went out after edits)
