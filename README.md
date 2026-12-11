@@ -11,6 +11,10 @@ Look into a claim, a project or a link and find out what is real.
 | Skill | What it does | Works in |
 | --- | --- | --- |
 | [dig-contract](research/dig-contract/) | Checks a claim with primary sources and its own read-only look at the blockchain, and returns a short findings brief with labeled facts and no verdict. | Grok Bot, Claude Code, Cursor |
+| [quick-dig](research/quick-dig/) | A short dig on one lead, usually about a minute, 15 minutes at most, that returns a small findings brief with labeled facts, sources and no verdict label. | Grok Bot, Claude Code |
+| [quick-check](research/quick-check/) | Checks whether something said is true: a pasted text, another bot's message, or the bot's own last answer. Checks each claim against fresh sources, then whether the conclusion follows. Marks each claim holds, shaky, wrong or not checked. | Grok Bot, Claude Code |
+
+Which one to use: quick-dig when you need an answer in the chat now, to decide or draft. dig-contract when someone will rely on the result later, when money or tokens are involved, or when you want a full dig with a file. To check whether something said is true, use quick-check. Each one works on its own: any single bot can load it when it needs it, no team of bots required.
 
 ## x-growth
 
@@ -55,7 +59,7 @@ mkdir -p ~/.cursor/skills && cp -r research/dig-contract ~/.cursor/skills/   # C
 ## Tested
 
 - Grok Bot (November and December 2026): every skill ran end to end, and installing from a folder link worked.
-- Claude Code with Claude Opus 5.5 (November and December 2026): dig-contract, ghostwriter, scout-digest and statcard were picked up from their descriptions alone and followed their steps.
+- Claude Code with Claude Opus 5.5 (November and December 2026): dig-contract, ghostwriter, scout-digest, statcard, quick-check and quick-dig were picked up from their descriptions alone and followed their steps.
 - Cursor (November and December 2026): the skills loaded on their own. With the model on Auto, agents sometimes said they had opened pages they only saw in search results, so check the sources they cite.
 
 Results depend on the model. The skills are plain instructions: a stronger model follows them closely, while a weaker one may skip a step or claim a check it didn't do.
