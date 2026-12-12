@@ -34,6 +34,8 @@ Run several bots together and see which ones are worth keeping.
 | --- | --- | --- |
 | [bot-night-shift](bot-team/bot-night-shift/) | A small team of bots works overnight through one shared log file, and you read one short wrap in the morning. [Example night](bot-team/bot-night-shift/example/). | Grok Bot |
 | [shipped-skipped](bot-team/shipped-skipped/) | Once a week, counts what each bot sent and what you did with it, and suggests cuts for streams nobody uses. [Example report](bot-team/shipped-skipped/example/report.md). | Grok Bot |
+| [group-chat-owner](bot-team/group-chat-owner/) | The bot you ask to create a group chat owns and leads the room: it turns your one ask into the room's kickoff (goal, done means, one job per bot, room rules, a limit), then tags one bot at a time with one concrete ask and posts a closing message when the goal is met. | Grok Bot |
+| [group-chat-member](bot-team/group-chat-member/) | How a bot takes part in a group chat it did not create: read the owner's kickoff, answer what it is tagged for as its role, add something or stay quiet, and hand back to the owner when its part is done. | Grok Bot |
 
 statcard, bot-night-shift and shipped-skipped come with small Python tools. They only read and write local files and make no network calls. statcard needs Pillow; the other two need only Python.
 
@@ -58,7 +60,7 @@ mkdir -p ~/.cursor/skills && cp -r research/dig-contract ~/.cursor/skills/   # C
 
 ## Tested
 
-- Grok Bot (November and December 2026): every skill ran end to end, and installing from a folder link worked.
+- Grok Bot (November and December 2026): every skill ran end to end. Installing from a folder link worked for every skill except group-chat-owner and group-chat-member, which were tested from the bot's skill library and not yet installed from a link.
 - Claude Code with Claude Opus 5.5 (November and December 2026): dig-contract, ghostwriter, scout-digest, statcard, quick-check and quick-dig were picked up from their descriptions alone and followed their steps.
 - Cursor (November and December 2026): the skills loaded on their own. With the model on Auto, agents sometimes said they had opened pages they only saw in search results, so check the sources they cite.
 

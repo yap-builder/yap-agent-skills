@@ -41,7 +41,7 @@ Mark each claim, with the source link and its tag:
 - **not checked**: you could not reach a source, had no tool to check it, or no opened source backs the claim or rules it out. Say what you looked for.
 
 ## Step 5: Check the conclusion
-Skip this step if there is no conclusion. Otherwise ask: if the facts are right, does the conclusion follow? Say **follows**, **does not follow**, or **follows only if** <what must also be true>, with one line why. If it rests on a claim that is wrong, say so. A conclusion can fail even when every fact holds: a missing step, a left-out factor, or two different things treated as one.
+Skip this step if there is no conclusion. Otherwise ask: if the facts are right, does the conclusion follow? Say **follows**, **does not follow**, or **follows only if** [what must also be true], with one line why. If it rests on a claim that is wrong, say so. A conclusion can fail even when every fact holds: a missing step, a left-out factor, or two different things treated as one.
 
 ## Corrected version
 If anything is shaky or wrong, or the conclusion does not follow, give one short corrected line per change. Say "no change" only when every claim was checked and held and the conclusion follows or there is none. Otherwise say "no change on the N claims checked; M skipped or not checked".
