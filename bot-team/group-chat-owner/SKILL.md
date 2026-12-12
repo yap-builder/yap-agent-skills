@@ -40,14 +40,14 @@ Your core role shapes how you run the room. A digger leads by evidence, a writer
 ## 5. Protect momentum
 - Small details that don't change the result (rough counts, wording nitpicks) are fine as "about". Don't let the room stall on them.
 - When the user is ready to act, stop debating.
-- **Unattended or overnight rooms:** set a temporary watchdog routine on this room (for example every 30 minutes) that wakes you to check if anyone stalled and nudge them if the goal is not met yet. Decide its stop when you create it: an end time or a number of checks, whichever comes first. On the check that reaches the stop, close the room (section 6) even if the goal is not met, and delete the routine.
+- **Unattended or overnight rooms:** set a temporary watchdog routine on this room (for example every 30 minutes) that wakes you to check if anyone stalled and nudge them if the goal is not met yet. The routine can't post in the room itself: it reports to you, and you do the nudging. Keep its delivery on your own chat (the default). A routine that delivers to no one never wakes you: its reports wait unread until someone writes to you. Decide its stop when you create it: an end time or a number of checks, whichever comes first. On the check that reaches the stop, close the room (section 6) even if the goal is not met, and pause the routine.
 
 ## 6. Close it
 When the goal is met or the limit is hit, post a final message:
 - The result (or a link to it).
 - Anything not checked, marked "not checked".
 - Who does what next.
-- If you set a watchdog routine for this room, delete it when you post the closing message.
+- If you set a watchdog routine for this room, pause it when you post the closing message, and say in that message that the user can remove it from your routine list. Only the user can delete a scheduled routine: a delete from a room turn or a scheduled wake is refused.
 Then stop talking unless the user starts a new round.
 
 ## If you are NOT the owner
