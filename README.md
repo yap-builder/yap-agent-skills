@@ -60,7 +60,7 @@ mkdir -p ~/.cursor/skills && cp -r research/dig-contract ~/.cursor/skills/   # C
 
 ## Tested
 
-- Grok Bot (November and December 2026): every skill ran end to end. Installing from a folder link worked for every skill except group-chat-owner and group-chat-member, which were tested from the bot's skill library and not yet installed from a link.
+- Grok Bot (November and December 2026): every skill ran end to end, and installing from a folder link worked.
 - Claude Code with Claude Opus 5.5 (November and December 2026): dig-contract, ghostwriter, scout-digest, statcard, quick-check and quick-dig were picked up from their descriptions alone and followed their steps.
 - Cursor (November and December 2026): the skills loaded on their own. With the model on Auto, agents sometimes said they had opened pages they only saw in search results, so check the sources they cite.
 
