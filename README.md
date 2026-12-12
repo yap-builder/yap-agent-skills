@@ -43,6 +43,8 @@ statcard, bot-night-shift and shipped-skipped come with small Python tools. They
 
 **Grok Bot:** send your bot the link to the skill folder you want and ask it to save the skill. For example, the dig-contract folder is at `research/dig-contract`.
 
+If your bot says it can't read the folder page, send it the direct link to the file instead, for example `https://raw.githubusercontent.com/yap-builder/yap-agent-skills/main/research/dig-contract/SKILL.md`.
+
 **Claude Code and Cursor:** clone the repo, then copy the skill folder (the one that holds `SKILL.md`) into your skills folder.
 
 ```bash
