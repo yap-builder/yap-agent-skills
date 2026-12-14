@@ -16,7 +16,7 @@ class PoolTests(unittest.TestCase):
         with open(EXAMPLE, encoding="utf-8") as f:
             entries, errors = pool.check(f.read())
         self.assertEqual(errors, [])
-        self.assertEqual(len(entries), 10)
+        self.assertEqual(len(entries), 11)
 
     def test_bad_lines(self):
         text = "\n".join([
@@ -34,7 +34,7 @@ class PoolTests(unittest.TestCase):
             entries, _ = pool.check(f.read())
         out = pool.wrap(entries)
         self.assertIn("builder 4", out)
-        self.assertIn("1 fix (week 4 total", out)
+        self.assertIn("checker 3:06 AM PT: week 4 total was 31, is 29", out)
         self.assertIn("one numbered list", out)
         self.assertNotIn("Bot-to-bot messages", out)
         fixes = out.split("## Fixes made")[1].split("## Ideas")[0]

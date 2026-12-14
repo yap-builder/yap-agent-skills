@@ -48,7 +48,7 @@ Tests only: `python3 -m unittest discover -s tests`
 
 One test also checks that every committed sample PNG still matches what its JSON renders, so the README samples never go stale after a code change.
 
-That pixel-match test is skipped when `STATCARD_FONT_DIR` is set, because other font files can change pixels slightly. Unset it to run the test.
+That pixel-match test is skipped when `STATCARD_FONT_DIR` is set, because other font files can change pixels slightly. Off Grok Bot you always need `STATCARD_FONT_DIR`, so there the test is always skipped; it runs only on a Grok Bot computer.
 
 ## JSON format
 
@@ -96,9 +96,9 @@ Or copy and paste this into a terminal. It downloads the fonts into a `fonts` fo
 
 ```bash
 mkdir -p fonts/Antonio "fonts/IBM Plex Mono" "fonts/Space Mono"
-curl -L -o fonts/Antonio/Antonio-VariableFont_wght.ttf "https://github.com/google/fonts/raw/main/ofl/antonio/Antonio%5Bwght%5D.ttf"
-curl -L -o "fonts/IBM Plex Mono/IBMPlexMono-Bold.ttf" https://github.com/google/fonts/raw/main/ofl/ibmplexmono/IBMPlexMono-Bold.ttf
-curl -L -o "fonts/Space Mono/SpaceMono-Regular.ttf" https://github.com/google/fonts/raw/main/ofl/spacemono/SpaceMono-Regular.ttf
+curl -fL -o fonts/Antonio/Antonio-VariableFont_wght.ttf "https://github.com/google/fonts/raw/main/ofl/antonio/Antonio%5Bwght%5D.ttf"
+curl -fL -o "fonts/IBM Plex Mono/IBMPlexMono-Bold.ttf" https://github.com/google/fonts/raw/main/ofl/ibmplexmono/IBMPlexMono-Bold.ttf
+curl -fL -o "fonts/Space Mono/SpaceMono-Regular.ttf" https://github.com/google/fonts/raw/main/ofl/spacemono/SpaceMono-Regular.ttf
 export STATCARD_FONT_DIR="$PWD/fonts"
 ```
 

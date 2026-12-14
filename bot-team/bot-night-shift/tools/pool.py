@@ -10,7 +10,7 @@ import sys
 from collections import Counter
 
 TAGS = ("did", "idea", "done", "fixed")
-TIME_RE = re.compile(r"^\d{1,2}:\d{2}\s*(AM|PM)(\s+[A-Z]{2,4})?$", re.I)
+TIME_RE = re.compile(r"^\d{1,2}:\d{2}(\s*(AM|PM))?(\s+([A-Z]{2,4}|UTC[+-]\d{1,2}(:\d{2})?))?$", re.I)
 # A line is a fix when it says a fix was made: the verb "fixed" ("fixed README note"),
 # or a count ("1 fix", "2 fixes"), or says it "acted on checker" (applied a
 # checker's fix). A bare noun, as in "one layout fix" or "committed checker's fixes",
@@ -21,11 +21,12 @@ NEEDS_RE = re.compile(r"needs yes/no", re.I)
 
 
 def entry_lines(text):
-    """Lines that look like pool entries: start with a digit and contain a pipe."""
+    """Lines that look like pool entries: start with a digit and contain a pipe,
+    or contain 2 or more pipes (so a line with a missing time is reported, not skipped)."""
     out = []
     for n, line in enumerate(text.splitlines(), 1):
         s = line.strip()
-        if s and s[0].isdigit() and "|" in s:
+        if s and ((s[0].isdigit() and "|" in s) or (s.count("|") >= 2 and not s.startswith("|"))):
             out.append((n, s))
     return out
 

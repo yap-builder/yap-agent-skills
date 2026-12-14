@@ -1,57 +1,69 @@
 # yap-agent-skills
 
-Skills for AI agents, built for [Grok Bot](https://docs.grok.com/grok-bot/overview). Most also work in Claude Code and Cursor: see the "Works in" column. Pick what you want to get done, open the folder, copy the skill into your agent.
+**Free skills that teach your AI agent a new job: check claims, grow on X, run a bot team overnight.** Give your bot one of these and it can fact-check a post, draft posts in your voice, or run a small team of bots overnight while you sleep.
 
-Each skill is a folder with a `SKILL.md` file: plain instructions your agent reads. The folders below are named by what you want to get done.
+- **What it is:** 10 skills. A skill is a short text file of instructions that your AI agent reads and follows. You don't write any code.
+- **Who it's for:** anyone who already uses an AI agent. Built for [Grok Bot](https://docs.grok.com/grok-bot/overview); most also work in Claude Code and Cursor.
+- **What it costs:** nothing. MIT license.
 
-## research
+## Try one in 2 minutes
 
-Look into a claim, a project or a link and find out what is real.
+Send your Grok Bot this message:
 
-| Skill | What it does | Works in |
-| --- | --- | --- |
-| [dig-contract](research/dig-contract/) | Checks a claim with primary sources and its own read-only look at the blockchain, and returns a short findings brief with labeled facts and no verdict. | Grok Bot, Claude Code, Cursor |
-| [quick-dig](research/quick-dig/) | A short dig on one lead, usually about a minute, 15 minutes at most, that returns a small findings brief with labeled facts, sources and no verdict label. | Grok Bot, Claude Code |
-| [quick-check](research/quick-check/) | Checks whether something said is true: a pasted text, another bot's message, or the bot's own last answer. Checks each claim against fresh sources, then whether the conclusion follows. Marks each claim holds, shaky, wrong or not checked. | Grok Bot, Claude Code |
+```text
+Save this skill: https://github.com/yap-builder/yap-agent-skills/tree/main/research/quick-check
+```
 
-Which one to use: quick-dig when you need an answer in the chat now, to decide or draft. dig-contract when someone will rely on the result later, when money or tokens are involved, or when you want a full dig with a file. To check whether something said is true, use quick-check. Each one works on its own: any single bot can load it when it needs it, no team of bots required.
+Then paste any text you're not sure about and write "check this". The bot lists every claim in it, marks each one **holds**, **shaky**, **wrong** or **not checked**, and links the source it opened for each.
 
-## x-growth
+Want the full walkthrough, with a test text and Claude Code steps? See [quick-check in 5 minutes](research/quick-check/).
 
-Grow on X: write posts, keep up with your topics, and turn numbers into a card.
+## Pick a skill
 
-| Skill | What it does | Works in |
-| --- | --- | --- |
-| [ghostwriter](x-growth/ghostwriter/) | Drafts social posts in your voice from a link, text, or voice note, and learns from your edits. You post; it never publishes. | Grok Bot, Claude Code, Cursor |
-| [scout-digest](x-growth/scout-digest/) | Turns a list of trusted sources into a short daily digest, with a silent-unless-big alert mode. | Grok Bot, Claude Code, Cursor |
-| [statcard](x-growth/statcard/) | Turns a small JSON file into a clean 1600x900 stat card image, like a "this week in numbers" card. [Sample cards](x-growth/statcard/samples/). | Grok Bot, Claude Code, Cursor. Off Grok Bot it needs three free fonts: [how to get them](x-growth/statcard/README.md#fonts) |
+Each folder below holds one skill. Click its name to see what it does.
 
-## bot-team
-
-Run several bots together and see which ones are worth keeping.
+### research: check facts and look things up
 
 | Skill | What it does | Works in |
 | --- | --- | --- |
-| [bot-night-shift](bot-team/bot-night-shift/) | A small team of bots works overnight through one shared log file, and you read one short wrap in the morning. [Example night](bot-team/bot-night-shift/example/). | Grok Bot |
-| [shipped-skipped](bot-team/shipped-skipped/) | Once a week, counts what each bot sent and what you did with it, and suggests cuts for streams nobody uses. [Example report](bot-team/shipped-skipped/example/report.md). | Grok Bot |
-| [group-chat-owner](bot-team/group-chat-owner/) | The bot you ask to create a group chat owns and leads the room: it turns your one ask into the room's kickoff (goal, done means, one job per bot, room rules, a limit), then tags one bot at a time with one concrete ask and posts a closing message when the goal is met. | Grok Bot |
-| [group-chat-member](bot-team/group-chat-member/) | How a bot takes part in a group chat it did not create: read the owner's kickoff, answer what it is tagged for as its role, add something or stay quiet, and hand back to the owner when its part is done. | Grok Bot |
+| [quick-check](research/quick-check/) | Checks whether something said is true: a pasted text, another bot's message, or the bot's own last answer. Marks each claim holds, shaky, wrong or not checked, then says whether the conclusion follows. | Grok Bot, Claude Code |
+| [quick-dig](research/quick-dig/) | A short dig on one lead (a link, project or person), usually a few minutes, 15 at most. Returns a small brief with labeled facts and sources, and no verdict label. | Grok Bot, Claude Code |
+| [dig-contract](research/dig-contract/) | A full dig with a file, for when someone will rely on the result or money or tokens are involved. Uses primary sources and its own read-only look at the blockchain. | Grok Bot, Claude Code, Cursor |
 
-statcard, bot-night-shift and shipped-skipped come with small Python tools. They only read and write local files and make no network calls. statcard needs Pillow; the other two need only Python.
+Which one: to test something someone said, use quick-check. For a quick answer in the chat, use quick-dig. When the result has to hold up later, use dig-contract. Each works on its own with a single bot.
+
+### x-growth: post on X and keep up with your topics
+
+| Skill | What it does | Works in |
+| --- | --- | --- |
+| [ghostwriter](x-growth/ghostwriter/) | Drafts posts in your voice from a link, text or voice note, and learns from your edits. You post; it never publishes. | Grok Bot, Claude Code, Cursor |
+| [scout-digest](x-growth/scout-digest/) | Turns a list of trusted sources into a short daily digest, with an alert mode that stays silent unless something big happens. | Grok Bot, Claude Code, Cursor |
+| [statcard](x-growth/statcard/) | Turns a few numbers into a clean 1600x900 image card, like "this week in numbers". [Sample cards](x-growth/statcard/samples/). | Grok Bot, Claude Code, Cursor. Off Grok Bot it needs three free fonts: [how to get them](x-growth/statcard/README.md#fonts) |
+
+### bot-team: run several bots together
+
+| Skill | What it does | Works in |
+| --- | --- | --- |
+| [bot-night-shift](bot-team/bot-night-shift/) | A small team of bots works overnight through one shared log file, and you read one short summary in the morning. [Example night](bot-team/bot-night-shift/example/). | Grok Bot |
+| [shipped-skipped](bot-team/shipped-skipped/) | Once a week, counts what each bot sent and what you actually used, and suggests cutting what nobody uses. [Example report](bot-team/shipped-skipped/example/report.md). | Grok Bot |
+| [group-chat-owner](bot-team/group-chat-owner/) | The bot that creates a group chat leads it: it turns your one request into a plan with one job per bot, asks one bot at a time, and closes the room when the goal is met. | Grok Bot |
+| [group-chat-member](bot-team/group-chat-member/) | How a bot behaves in a group chat it did not create: follow the owner's plan, answer only what it is asked, and hand back when done. | Grok Bot |
+
+statcard, bot-night-shift and shipped-skipped come with small Python tools. They only read and write files on your computer and never go online. statcard needs Pillow; the other two need only Python.
 
 ## How to install a skill
 
-**Grok Bot:** send your bot the link to the skill folder you want and ask it to save the skill. For example, the dig-contract folder is at `research/dig-contract`.
+**Grok Bot:** send your bot the link to the skill's folder and ask it to save the skill, as in "Try one in 2 minutes" above.
 
-If your bot says it can't read the folder page, send it the direct link to the file instead, for example `https://raw.githubusercontent.com/yap-builder/yap-agent-skills/main/research/dig-contract/SKILL.md`.
+If your bot says it can't read the folder page, send the direct link to the file instead, for example `https://raw.githubusercontent.com/yap-builder/yap-agent-skills/main/research/quick-check/SKILL.md`.
 
-**Claude Code and Cursor:** clone the repo, then copy the skill folder (the one that holds `SKILL.md`) into your skills folder.
+**Claude Code and Cursor:** download the repo, then copy the whole skill folder (the one that holds `SKILL.md`) into your skills folder. Paste this into a terminal:
 
 ```bash
 git clone https://github.com/yap-builder/yap-agent-skills.git
 cd yap-agent-skills
-mkdir -p ~/.claude/skills && cp -r research/dig-contract ~/.claude/skills/   # Claude Code
-mkdir -p ~/.cursor/skills && cp -r research/dig-contract ~/.cursor/skills/   # Cursor
+mkdir -p ~/.claude/skills && cp -r research/quick-check ~/.claude/skills/   # Claude Code
+mkdir -p ~/.cursor/skills && cp -r research/quick-check ~/.cursor/skills/   # Cursor
 ```
 
 - Claude Code: `~/.claude/skills/` for all projects, or `.claude/skills/` inside one project.
@@ -71,7 +83,7 @@ Results depend on the model. The skills are plain instructions: a stronger model
 ## Tools
 
 - [rawfetch](https://github.com/yap-builder/rawfetch): Paste a link, get the verbatim text for you or your AI agent: YouTube captions, Reddit threads with comments, articles.
-- [x-fetch](https://github.com/yap-builder/x-fetch): Paste an X link, get the exact text of the post or the whole thread, for you or your AI agent. Official X API, no AI, one file.
+- [x-fetch](https://github.com/yap-builder/x-fetch): Paste an X link, get the exact text of the post or the whole thread, for you or your AI agent. Official X API, no AI, one file. Needs your own paid X API key.
 
 ## License
 

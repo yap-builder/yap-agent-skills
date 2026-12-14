@@ -13,6 +13,10 @@ Turn 1 to 5 numbers into a clean, post-ready 1600x900 PNG card.
 - The user wants an image for a post, a slide, or a README.
 - Not for: time series with many points, tables wider than 5 rows, or anything needing a real chart axis.
 
+## Before the first card (off Grok Bot)
+
+On a Grok Bot computer the fonts are already there. Anywhere else, if `--check` passes but the render says `font not found` or `broken font file`, get the three fonts first: follow the Fonts section in README.md, then set `STATCARD_FONT_DIR`.
+
 ## How
 
 1. Pick the one claim the card makes. Write it as the headline: 1 to 3 short lines, last line is the punch (it renders in the accent color).
@@ -49,3 +53,4 @@ python3 statcard.py card.json card.png
 - `value` sets bar length, `display` is what readers see. Keep them consistent.
 - Keep labels short (about 16 characters); long text shrinks to fit and gets small.
 - Use `color` per row only when color means something (for example green up, red down).
+- Latin text only. Two of the three fonts, the headline one included, have no Cyrillic, and none has Greek or CJK, so those letters render as empty boxes, and `--check` does not catch it.

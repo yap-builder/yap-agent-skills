@@ -92,7 +92,10 @@ def _font(name, size, weight=None):
     path = os.path.join(FONT_DIR, FONTS[name])
     if not os.path.exists(path):
         raise CardError("font not found: %s (set STATCARD_FONT_DIR)" % path)
-    f = ImageFont.truetype(path, size * S)
+    try:
+        f = ImageFont.truetype(path, size * S)
+    except OSError:
+        raise CardError("broken font file: %s (download it again, see README.md#fonts)" % path)
     if weight is not None:
         try:
             f.set_variation_by_axes([weight])

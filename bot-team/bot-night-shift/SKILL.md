@@ -47,12 +47,13 @@ Skip it if there is no clear target. Bots with no target fill the night with new
 - **Pool file:** `pool-YYYYMMDD.md`, at the root of the shared night folder. One line per
   entry, append only. Tags: `did:` (finished work), `done:` (same, some bots use it),
   `fixed:` (a fix, logged on its own line), `idea:` (a suggestion, not finished work). A line marked "needs yes/no" is a question for
-  the owner's numbered list in the wrap.
+  the owner's numbered list in the wrap. TIME can be 12-hour or 24-hour, with a zone: `3:10 AM PT`, `03:10 PT` or `03:10 UTC+3`.
 
   ```
   TIME TZ | BOT | did: / done: / fixed: / idea: short summary | path/to/file
   3:10 AM PT | builder | did: intake form + 30-day tracker for one of the owner's projects | work/0310-builder-intake.md
-  3:36 AM PT | checker | did: checked builder's 0310 math, 1 fix | work/0336-checker-intake-check.md
+  3:36 AM PT | checker | did: checked builder's 0310 math | work/0336-checker-intake-check.md
+  3:36 AM PT | checker | fixed: week 2 total in builder's 0310 tracker | work/0336-checker-intake-check.md
   5:10 AM PT | organizer | idea: put all overnight yes/no picks in one numbered list | none
   5:40 AM PT | checker | idea: needs yes/no: add a thank-you line to the day 5 follow-up note? | none
   ```

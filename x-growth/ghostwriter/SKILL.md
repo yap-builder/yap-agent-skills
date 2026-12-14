@@ -10,7 +10,7 @@ Draft social posts in the user's voice. The user posts. You never publish.
 The user wants a post, thread, or reply drafted from a link, some raw text, a voice note, or a topic.
 
 ## Setup (ask once, then reuse)
-Keep a short **style notes** file, for example `style-notes.md`. Build it from the user's 10 to 20 most recent original posts. Skip replies and reposts. It holds:
+Keep a short **style notes** file, for example `style-notes.md`. Keep it and the drafts log in one fixed folder, for example `~/ghostwriter/`, not in the current project, so every chat uses the same voice. Build it from the user's 10 to 20 most recent original posts. Skip replies and reposts. It holds:
 - A few do's and don'ts: casing, line breaks, whether handles should be clickable, words or punctuation they dislike, tone.
 - **Signature moves:** openers, closers, recurring formats, slang.
 - The 3 to 5 newest shipped examples (your draft vs what they posted, or the final text). Drop the oldest when you add a new one.
@@ -47,12 +47,12 @@ Offer 1 to 3 options, labeled, for example:
 
 Follow the style card in the notes: casing, line breaks, clickable handles, banned words and punctuation, signature moves. Use "(replies only)" rules for replies only. Match their voice. No hype they would not use.
 
-The option the user picks is what gets logged as the original draft. Save that text, word for word, to `drafts-log.md`.
+Log the option the user picks, as Setup says.
 
 ### 5. Revise
 When the user asks for a change:
 - Re-read their latest live draft first (in chat or in the drafting tool). Do not edit a stale copy.
-- Back up the current draft to `drafts-log.md` before you change it, and log each change tagged by who made it (you at their request, you after a fact check, or the user's own edit).
+- Back up the current draft and log the change, as Setup says.
 - Change only what they asked.
 - Never overwrite their edits.
 

@@ -12,7 +12,7 @@ The user wants a daily (or regular) roundup of a topic such as crypto, AI, gamin
 ## Setup (the agent builds it, the user approves it)
 The user names the topic. You propose defaults for scope, mode, and time window, and only ask the user to confirm them. Then do the rest yourself.
 
-1. **Confirm the topic and defaults.** The user names the topic. Propose defaults for scope (for example: "general crypto: majors, DeFi, regulation, hacks. No price chatter."), mode (`digest`, `alert`, or both), and the window (default: last 24 hours). Only ask the user to confirm them.
+1. **Confirm the topic and defaults.** The user names the topic. Propose defaults for scope (for example: "general crypto: majors, DeFi, regulation, hacks. No price chatter."), mode (`digest`, `alert`, or both), and the window (default: last 24 hours, counted in the user's time zone). Only ask the user to confirm them.
 2. **Build the source list, in this order:**
    1. **Official sources:** project and company blogs, docs, changelogs, GitHub releases, status pages, regulator and filing sites.
    2. **Data:** the main data sites for the field (for crypto: block explorers, DefiLlama, on-chain dashboards; for AI: benchmarks and leaderboards).
@@ -70,7 +70,7 @@ Run more often (for example two or three times a day) but only send a message wh
 - A regulation or court decision that changes the rules.
 - A major launch or shutdown in the user's lanes.
 
-This needs a scheduler: first look for the app's own scheduling (routines, scheduled tasks), with cron as a fallback. If there's neither, tell the user once, and do the check at the next run instead.
+Alert mode needs a scheduler too. Find one, or tell the user there is none, as Setup step 5 says.
 
 If nothing clears the bar, send nothing. When something does, send one or two lines: what happened, why it matters, the link. Don't repeat an alert in the next digest unless there is new information.
 

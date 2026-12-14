@@ -38,7 +38,7 @@ Show me the pool file and the routine prompts before anything runs.
 
 ## Quick start
 
-1. Copy `SKILL.md` into your bot's skills.
+1. Copy the whole `bot-night-shift` folder into your bot's skills, not only `SKILL.md`: step 5 runs `tools/pool.py` from it.
 2. Write the owner's target list at the top of a new pool file.
 3. Give each bot a Grok Bot routine from the template in section 9 of `SKILL.md`, every 30
    minutes from a start time to an end time. Stagger them a few minutes apart (for example

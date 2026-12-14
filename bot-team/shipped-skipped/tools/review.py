@@ -107,6 +107,8 @@ def report(data):
     on_request = set(data.get("on_request", []))
     bots = score(items, counts)
     out = [f"# Shipped / skipped: {data.get('week', 'this week')}", ""]
+    if data.get("_note"):
+        out += [f"> {data['_note'].rstrip('.')}.", ""]
     out.append("## Shipped this week")
     shipped = [it for it in items if it["outcome"] == "shipped"]
     out += [f"- {it['bot']}: {it['title']}" + (f" ({it['note']})" if it.get("note") else "") for it in shipped]

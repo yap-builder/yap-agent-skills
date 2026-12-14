@@ -1,6 +1,6 @@
 ---
 name: dig-contract
-description: "Use when the user drops a lead, claim, project, raise, product, or link and wants to know what is real, or asks whether something is true."
+description: "Use when the user drops a lead, claim, project, raise, product, or link and wants a full dig with a file, or when money or tokens are involved. For a quick answer in chat use quick-dig; to check whether a statement someone made is true use quick-check."
 ---
 # Dig contract
 
