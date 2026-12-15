@@ -34,7 +34,7 @@ check this:
 The Eiffel Tower was finished in 1889 for the Paris World's Fair. It is 330 meters tall, and it stayed the tallest structure in the world until 1950, so it held that record for more than 60 years.
 ```
 
-The text mixes true and false on purpose, so you can see every kind of answer.
+The text mixes true and false on purpose, so you can see a claim that holds, one that's wrong, and a conclusion that doesn't follow.
 
 ## 3. Read the answer (3 minutes)
 
@@ -49,8 +49,8 @@ For the test text you should see roughly this:
 
 - finished in 1889 for the World's Fair: **holds**
 - 330 meters tall: **holds**
-- tallest structure until 1950: **wrong**, because the Chrysler Building in New York passed it in 1930
-- the conclusion "more than 60 years": **does not follow**, because the record lasted about 41 years
+- tallest structure until 1950: **wrong**, because New York skyscrapers passed it in 1930 and 1931 (the Chrysler Building, then the Empire State Building)
+- the conclusion "more than 60 years": **does not follow**, because the record lasted about 41 or 42 years
 
 Then a **Corrected** line with the fixed version, and a **Skipped** line naming any claim it did not check.
 
