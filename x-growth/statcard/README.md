@@ -23,12 +23,16 @@ Checked in Claude Code on a Mac: a fresh agent picked up the skill and rendered 
 
 ## Quick start
 
-Off Grok Bot, you need the three fonts (Antonio, IBM Plex Mono and Space Mono from Google Fonts) and `STATCARD_FONT_DIR` pointing to them. See [Fonts](#fonts).
+Off Grok Bot, you need the three fonts (Antonio, IBM Plex Mono and Space Mono from Google Fonts) and `STATCARD_FONT_DIR` pointing to them. Do [Fonts](#fonts) first, then run this in the same terminal, in this folder:
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install pillow
 python3 statcard.py samples/bench-dark.json card.png
 ```
+
+In a new terminal, run the `source` line and the `export` line from Fonts again.
 
 Check a JSON without rendering (lists every problem, one per line, exit 1 if any; needs no fonts):
 
@@ -38,13 +42,15 @@ python3 statcard.py --check card.json
 
 ## Run the tests
 
-One command runs all tests and re-renders every sample card:
+One command runs all tests and renders every sample card:
 
 ```bash
 ./verify.sh
 ```
 
 Tests only: `python3 -m unittest discover -s tests`
+
+With `STATCARD_FONT_DIR` set, the cards go into a temporary folder, so your copy of the repo stays unchanged. Without it (on a Grok Bot computer), they replace the PNGs in `samples/`.
 
 One test also checks that every committed sample PNG still matches what its JSON renders, so the README samples never go stale after a code change.
 

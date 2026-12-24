@@ -73,7 +73,7 @@ mkdir -p ~/.cursor/skills
 cp -Rn research/quick-check ~/.cursor/skills/
 ```
 
-`-n` means files you already have are never replaced. So if you have your own skill with the same name, yours stays and the new one is not installed: see "Name clash" below. To update a skill you copied earlier, delete its folder first, then copy again.
+`-n` means files you already have are never replaced. So if you have your own skill with the same name, your `SKILL.md` stays and the new skill does not start working: see "Name clash" below. To update a skill you copied earlier, delete its folder first, then copy again.
 
 - Claude Code: `~/.claude/skills/` for all projects, or `.claude/skills/` inside one project.
 - Cursor: `~/.cursor/skills/` (or `~/.agents/skills/`), or `.cursor/skills/` inside one project. Cursor also reads `~/.claude/skills/`, so a Claude Code install works in Cursor too.
