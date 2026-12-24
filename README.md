@@ -3,7 +3,7 @@
 **Free skills that teach your AI agent a new job: check claims, grow on X, run a bot team overnight.** Give your bot one of these and it can fact-check a post, draft posts in your voice, or run a small team of bots overnight while you sleep.
 
 - **What it is:** 10 skills. A skill is a short text file of instructions that your AI agent reads and follows. You don't write any code.
-- **Who it's for:** anyone who already uses an AI agent. Built for [Grok Bot](https://docs.grok.com/grok-bot/overview); most also work in Claude Code and Cursor.
+- **Who it's for:** anyone who already uses an AI agent. Built for [Grok Bot](https://docs.grok.com/grok-bot/overview); six also work in Claude Code, and four of those in Cursor.
 - **What it costs:** nothing. MIT license.
 
 ## Try one in 2 minutes
@@ -66,11 +66,11 @@ mkdir -p ~/.claude/skills
 cp -Rn research/quick-check ~/.claude/skills/
 ```
 
-For Cursor, the last two lines are:
+For Cursor, pick a skill that lists Cursor in the tables above. The last two lines are then, for example:
 
 ```bash
 mkdir -p ~/.cursor/skills
-cp -Rn research/quick-check ~/.cursor/skills/
+cp -Rn research/dig-contract ~/.cursor/skills/
 ```
 
 `-n` means files you already have are never replaced. So if you have your own skill with the same name, your `SKILL.md` stays and the new skill does not start working: see "Name clash" below. To update a skill you copied earlier, delete its folder first, then copy again.
