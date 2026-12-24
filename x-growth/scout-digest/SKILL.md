@@ -27,7 +27,7 @@ The user names the topic. You propose defaults for scope, mode, and time window,
      - A quick search shows no rugs, impersonation, or paid shilling.
      - Skip giveaway accounts, engagement farms, unsourced "100x" calls, and aggregators that never link a source.
 4. **Show the user a short list** with one link and one reason per entry (for example "core dev at X", "broke the Y hack first"). The user approves or removes entries. Never ask the user to come up with sources.
-5. **Save the setup** in a file (for example `scout-config.md`) and reuse it every run. Include an **Out of scope** line (topics or sources to skip). Every few weeks, drop sources that went quiet or turned into promo feeds, and suggest replacements. This needs a scheduler: first look for the app's own scheduling (routines, scheduled tasks), with cron as a fallback. If there's neither, tell the user once, and do the check at the next run instead.
+5. **Save the setup** in a file (for example `scout-config.md`) and reuse it every run. Include an **Out of scope** line (topics or sources to skip). Every few weeks, drop sources that went quiet or turned into promo feeds, and suggest replacements. This needs a scheduler: first look for the app's own scheduling (routines, scheduled tasks), with cron as a fallback. Before you schedule anything, say what will run and how often, and wait for a yes. If there's neither, tell the user once, and do the check at the next run instead.
 
 Sources 1 to 4 work with plain web search and no API keys. People on X are a bonus for users with X access; without it, skip them and say so once.
 
