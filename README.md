@@ -57,14 +57,23 @@ statcard, bot-night-shift and shipped-skipped come with small Python tools. They
 
 If your bot says it can't read the folder page, send the direct link to the file instead, for example `https://raw.githubusercontent.com/yap-builder/yap-agent-skills/main/research/quick-check/SKILL.md`.
 
-**Claude Code and Cursor:** download the repo, then copy the whole skill folder (the one that holds `SKILL.md`) into your skills folder. Paste this into a terminal:
+**Claude Code and Cursor:** download the repo, then copy the whole skill folder (the one that holds `SKILL.md`) into your skills folder. Paste this into a terminal for Claude Code:
 
 ```bash
 git clone https://github.com/yap-builder/yap-agent-skills.git
 cd yap-agent-skills
-mkdir -p ~/.claude/skills && cp -r research/quick-check ~/.claude/skills/   # Claude Code
-mkdir -p ~/.cursor/skills && cp -r research/quick-check ~/.cursor/skills/   # Cursor
+mkdir -p ~/.claude/skills
+cp -Rn research/quick-check ~/.claude/skills/
 ```
+
+For Cursor, the last two lines are:
+
+```bash
+mkdir -p ~/.cursor/skills
+cp -Rn research/quick-check ~/.cursor/skills/
+```
+
+`-n` means files you already have are never replaced. So if you have your own skill with the same name, yours stays and the new one is not installed: see "Name clash" below. To update a skill you copied earlier, delete its folder first, then copy again.
 
 - Claude Code: `~/.claude/skills/` for all projects, or `.claude/skills/` inside one project.
 - Cursor: `~/.cursor/skills/` (or `~/.agents/skills/`), or `.cursor/skills/` inside one project. Cursor also reads `~/.claude/skills/`, so a Claude Code install works in Cursor too.

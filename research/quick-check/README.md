@@ -22,8 +22,10 @@ Save this skill: https://raw.githubusercontent.com/yap-builder/yap-agent-skills/
 
 ```bash
 git clone https://github.com/yap-builder/yap-agent-skills.git
-mkdir -p ~/.claude/skills && cp -r yap-agent-skills/research/quick-check ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -Rn yap-agent-skills/research/quick-check ~/.claude/skills/
 ```
+
+`-n` keeps your files if you already have a skill named quick-check.
 
 ## 2. Give it something to check (1 minute)
 
